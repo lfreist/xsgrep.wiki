@@ -52,7 +52,7 @@ xs grep provides a library for grep-like searches.
 `Grep` provides three methods for performing searches:
 
 - `Grep::count()`: Count the number of matching lines and return the result as `uint64_t`
-- `Grep::search()`: Perform search according to the set options and return the results as `std::vector<Grep::Match>` (c.f. [`Grep::Match`](#grepmatch)
+- `Grep::search()`: Perform search according to the set options and return the results as `std::vector<Grep::Match>` (c.f. [`Grep::Match`](#grepmatch))
 - `Grep::write(std::ostream* stream)`: Perform search according to the set options and write the results to `stream` in a GNU grep-like format
 
 
