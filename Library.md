@@ -45,7 +45,7 @@ xs grep provides a library for grep-like searches.
 - `Grep::Grep(std::string pattern, std::string file)`: constructor initializing pattern and file
     - `pattern`: The pattern that is searched for
     - `file`: The file that is searched
-- `Grep::Grep(Grep::Options options)`: constructor with complete [options](#) instance
+- `Grep::Grep(Grep::Options options)`: constructor with complete [options](#grepoptions) instance
 
 ## `Grep::Options`
 
